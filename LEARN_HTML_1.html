@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/jpg" href="image/spy.jpeg" />
+    <title>About Me</title>
+  </head>
+  <body>
+    <!--STYLE-->
+    <style>
+      body {
+        background-color: rgb(136, 104, 178);
+        font-family: "Times New Roman", serif;
+        font-weight: bold;
+        color:white
+      }
+      h1 {
+        font-size: 40px;
+        color: rgb(255, 255, 255);
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      }
+      p {
+        line-height: 1.5;
+        color: white;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+      }
+
+      dt {
+        font-size: 18px;
+        color: rgb(255, 255, 255);
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+      }
+      dd {
+        font-size: 14px;
+        color: rgb(255, 255, 255);
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+      }
+
+    </style>
+
+    <!--AUDIO-->
+    <audio src="sound/sejiwa.mp3" type="audio/mpeg" muted></audio>
+
+    <!--CONTENT-->
+    <h1>About Me</h1>
+    <p>
+      Hello, my name is Rain.I am 23 years old and currently pursuing a degree
+      in Computer Engineering. However, i do like coding and programming.This
+      is my first time coding HTML from scratch and it is a very interesting
+      experience. I am excited to learn more about web development and create
+      amazing websites in the future.
+    </p>
+
+    <hr>
+
+
+    <h4>What I have learned so far in HTML :</h4>
+    <ul>
+        <li>Basic structure of HTML documents</li>
+        <li>Common HTML elements and their uses</li>
+        <li>How to create links and images</li>
+        <li>How to put audio and video on a webpage</li>
+        <li>A bit of CSS styling</li>
+    </ul>
+    
+
+    <h2>Let's go through</h2>
+    <dl>
+        <dt>1. Basic structure</dt>
+        <dd>The basic structure of an HTML document includes the <mark style="background-color:blue; color:white; border-radius:5px;">doctype declaration</mark>, <mark style="background-color:teal ; color:white; border-radius:5px;">html element</mark>, <mark style="background-color:red; color:white; border-radius:5px;">head element</mark>, and <mark style="background-color:indigo; color:white; border-radius:5px;">body element</mark>. 
+            The doctype declaration specifies the version of HTML being used, while the html element serves as the root element of the document. 
+            The head element contains metadata about the document, such as the title and links to external resources, 
+            while the body element contains the content that is displayed on the webpage.
+            <br><br>
+            <img src="image.png" alt="HTML STRUCTURE PICTURE" width="500px" height="300px" style="border-radius: 10px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);">
+        </dd>
+        <br><hr><br>
+        <dt>2. Common HTML elements</dt>
+        <dd>Some common HTML elements include <mark style="background-color:blue; color:white; border-radius:5px;">headings(<code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>)</mark>, 
+            <mark style="background-color:red; color:white; border-radius:5px;">paragraphs (<code>&lt;p&gt;</code>)</mark>, 
+            <mark style="background-color:rgb(60, 176, 193); color:white; border-radius:5px;">links(<code>&lt;a&gt;</code>)</mark>, 
+            <mark style="background-color:rgb(86, 150, 44); color:white; border-radius:5px;">images (<code>&lt;img&gt;</code>)</mark>, 
+            and <mark style="background-color:rgb(200, 114, 16); color:white; border-radius:5px;">lists (<code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, and <code>&lt;li&gt;</code>)</mark>. 
+            These elements are used to structure and format the content of a webpage, making it easier for users to read and navigate.
+        </dd>
+            <br><hr><br>  
+        
+        <dt>3. Links and images</dt>
+        <dd>To create a link in HTML, you can use the <mark style="background-color:blue; color:white; border-radius:5px;"><code>&lt;a&gt;</code> element</mark>, which stands for <mark style="background-color:blue; color:white; border-radius:5px;">"anchor"</mark>.
+             The <mark style="background-color:blue; color:white; border-radius:5px;"><code>&lt;a&gt;</code> element</mark> requires an <mark style="background-color:red; color:white; border-radius:5px;"><code>href</code> attribute</mark> that specifies the URL of the page you want to link to. 
+            For example,<mark style="background-color:rgb(32, 196, 90); color:white; border-radius:5px;"><code>&lt;a href="https://www.example.com"&gt;Visit Example&lt;/a&gt;</code></mark> creates a link that says "Visit Example" and takes the user to "https://www.example.com" when clicked.
+            <br><br>
+            <a href="https://github.com/kalzrain" style="color: lightblue; text-decoration: none; font-weight: bold;" target="_blank">My GitHub Profile</a>
+            <br><br>
+            To add an image to a webpage, you can use the <mark style="background-color:rgb(5, 42, 74); color:white; border-radius:5px;"><code>&lt;img&gt;</code> element</mark>. The <code>&lt;img&gt;</code> element requires a <code>src</code> attribute that specifies the URL of the image you want to display. 
+            For example, <mark style="background-color:rgb(32, 196, 90); color:white; border-radius:5px;"><code>&lt;img src="image.jpg" alt="Description of image"&gt;</code></mark> displays the image located at "image.jpg" and provides alternative text "Description of image" for accessibility purposes.
+            <br><br>
+            <img src="download.jpeg" alt="Description of image" width="300px" height="200px" style="border-radius: 10px; box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);">
+        </dd>
+
+        <br><hr><br>
+
+        <dt>4. Audio and video</dt>
+        <dd>To add audio to a webpage, you can use the <mark style="background-color:rgb(101, 21, 115); color:white; border-radius:5px;"><code>&lt;audio&gt;</code> element</mark>. The <code>&lt;audio&gt;</code> element requires a <code>src</code> attribute that specifies the URL of the audio file you want to play. 
+            For example, <mark style="background-color:rgb(32, 196, 90); color:white; border-radius:5px;"><code>&lt;audio src="sound.mp3" controls&gt;</code></mark> creates an audio player that allows users to play the "sound.mp3" file.
+            <br><br>
+            <audio src="song.mp3" type="audio/mpeg" controls style="width: 42%;"></audio>
+            <br><br>
+            To add video to a webpage, you can use the <mark style="background-color:rgb(114, 7, 7); color:white; border-radius:5px;"><code>&lt;video&gt;</code> element</mark>. The <code>&lt;video&gt;</code> element also requires a <code>src</code> attribute that specifies the URL of the video file you want to display. 
+            For example, <mark style="background-color:rgb(32, 196, 90); color:white; border-radius:5px;"><code>&lt;video src="video.mp4" controls&gt;</code></mark> creates a video player that allows users to play the "video.mp4" file.
+            <br><br>
+            <video src="videoplayback.mp4" controls style="height: 300px; width: 500px;"></video>
+        </dd>
+    </dl>
+
+
+
+
+    
+    
+    
+
+    </p>
+  </body>
+</html>
